@@ -1,18 +1,46 @@
-# allcounts.net
+<p align="center">
+  <a href="https://allcounts.net"><img src="images/hero.png" alt="allcounts: live charts under a starry sky" width="100%"></a>
+</p>
 
-**Real numbers. Correctly calculated. Of no consequence whatsoever.** · [allcounts.net](https://allcounts.net)
+<p align="center">
+  <b>Real numbers. Correctly calculated. Of no consequence whatsoever.</b><br>
+  <a href="https://allcounts.net">allcounts.net</a> · <a href="#deutsch">Deutsch</a>
+</p>
 
 allcounts shows live numbers from public data sources and compares things that have nothing to do with each other: the water level of the Rhine next to the number of people playing Cookie Clicker, Bitcoin next to the temperature in Berlin. Every value comes from a public source and is calculated correctly. What it means is up to you.
 
-This repository is the public contact point for the project. The code of the website lives in a separate, private repository. Issues opened here are read by hand and copied into our internal tracker.
+This repository is the public contact point for the project. The code of the website lives in a separate, private repository. Issues opened here are copied into our internal tracker and read by a human.
 
 ## How you can help
 
-- **Suggest a data source** → [open an API suggestion](../../issues/new?template=api-vorschlag.yml)
-- **Report a bug or a wrong number** → [open a bug report](../../issues/new?template=fehler.yml)
-- **Share an idea** for a dashboard, a comparison or a page → [open an idea](../../issues/new?template=idee.yml)
+- **Suggest a data source** → [open an API suggestion](https://github.com/happytunesai/allcounts.net/issues/new?template=api-vorschlag.yml)
+- **Report a bug or a wrong number** → [open a bug report](https://github.com/happytunesai/allcounts.net/issues/new?template=fehler.yml)
+- **Share an idea** for a dashboard, a comparison or a page → [open an idea](https://github.com/happytunesai/allcounts.net/issues/new?template=idee.yml)
 
 Prefer not to use a GitHub account? The [suggestion form on the website](https://allcounts.net/suggest) is anonymous. It stores nothing about you, no IP address and no cookie, so we cannot reply there.
+
+## A look inside
+
+<table>
+  <tr>
+    <td width="50%"><a href="https://allcounts.net"><img src="images/start.jpg" alt="Start page with live dashboards"></a><br><b>Dashboards</b>: two numbers that have nothing in common, side by side</td>
+    <td width="50%"><a href="https://allcounts.net/gaming"><img src="images/gaming.jpg" alt="Gaming page"></a><br><b>Gaming</b>: who is playing Cookie Clicker right now?</td>
+  </tr>
+  <tr>
+    <td width="50%"><a href="https://allcounts.net/city"><img src="images/weltatlas.jpg" alt="World atlas with a precipitation map"></a><br><b>World atlas</b>: countries, climate stations and odd records</td>
+    <td width="50%"><a href="https://allcounts.net/net"><img src="images/netz.jpg" alt="Network of all data series and sources"></a><br><b>Data network</b>: every series, source and API path at once</td>
+  </tr>
+</table>
+
+More than 60 designs, from serious to receipt paper:
+
+<table>
+  <tr>
+    <td width="33%"><a href="https://allcounts.net/?theme=kassenbon"><img src="images/design-kassenbon.jpg" alt="Receipt design"></a></td>
+    <td width="33%"><a href="https://allcounts.net/?theme=extrablatt"><img src="images/design-extrablatt.jpg" alt="Newspaper design"></a></td>
+    <td width="33%"><a href="https://allcounts.net/?theme=bauplan"><img src="images/design-bauplan.jpg" alt="Blueprint design"></a></td>
+  </tr>
+</table>
 
 ## What we can include
 
@@ -35,11 +63,11 @@ We check every suggestion, read the terms and test the source before it goes liv
 
 **Echte Zahlen. Korrekt berechnet. Völlig ohne Belang.** · [allcounts.net](https://allcounts.net)
 
-allcounts zeigt Live-Zahlen aus öffentlichen Datenquellen und vergleicht Dinge, die nichts miteinander zu tun haben. Dieses Repository ist die öffentliche Kontaktstelle. Der Code der Seite liegt in einem eigenen, privaten Repository. Issues von hier lesen wir von Hand und übernehmen sie in unsere interne Liste.
+allcounts zeigt Live-Zahlen aus öffentlichen Datenquellen und vergleicht Dinge, die nichts miteinander zu tun haben. Dieses Repository ist die öffentliche Kontaktstelle. Der Code der Seite liegt in einem eigenen, privaten Repository. Issues von hier landen in unserer internen Liste und werden von einem Menschen gelesen.
 
-- **Datenquelle vorschlagen** → [API-Vorschlag](../../issues/new?template=api-vorschlag.yml)
-- **Fehler oder falsche Zahl melden** → [Fehlermeldung](../../issues/new?template=fehler.yml)
-- **Idee teilen** → [Idee](../../issues/new?template=idee.yml)
+- **Datenquelle vorschlagen** → [API-Vorschlag](https://github.com/happytunesai/allcounts.net/issues/new?template=api-vorschlag.yml)
+- **Fehler oder falsche Zahl melden** → [Fehlermeldung](https://github.com/happytunesai/allcounts.net/issues/new?template=fehler.yml)
+- **Idee teilen** → [Idee](https://github.com/happytunesai/allcounts.net/issues/new?template=idee.yml)
 
 Ohne GitHub-Konto geht es anonym über das [Vorschlagsformular auf der Seite](https://allcounts.net/suggest).
 
