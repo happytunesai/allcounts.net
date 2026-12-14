@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Anonymous suggestion form · Anonymes Vorschlagsformular
+    url: https://allcounts.net/suggest
+    about: Suggest a data source without a GitHub account. We cannot reply there.
+  - name: allcounts.net
+    url: https://allcounts.net
+    about: The website itself.

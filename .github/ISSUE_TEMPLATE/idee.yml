@@ -1,0 +1,12 @@
+name: Share an idea · Idee teilen
+description: A dashboard, a pointless comparison, a page or a theme you would like to see.
+title: "Idea: "
+labels: ["idee"]
+body:
+  - type: textarea
+    id: idea
+    attributes:
+      label: Your idea · Deine Idee
+      description: The more absurd the comparison, the better.
+    validations:
+      required: true

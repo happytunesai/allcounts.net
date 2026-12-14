@@ -1,0 +1,42 @@
+name: Suggest a data source · Datenquelle vorschlagen
+description: A public API, feed or file with a number that is missing on allcounts.
+title: "API: "
+labels: ["api-vorschlag"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks! We can only include sources that work over **https without login, registration or API key**.
+        Please do not post keys or personal data. · Bitte keine Schlüssel und keine persönlichen Daten.
+  - type: input
+    id: url
+    attributes:
+      label: API address · Adresse der API
+      description: The URL that returns the number, starting with https://
+      placeholder: https://
+    validations:
+      required: true
+  - type: input
+    id: what
+    attributes:
+      label: Which number should be shown? · Welche Zahl soll gezeigt werden?
+      placeholder: "For example: water temperature of the Isar in Munich"
+    validations:
+      required: true
+  - type: input
+    id: docs
+    attributes:
+      label: Documentation or terms of use (optional) · Dokumentation oder Nutzungsbedingungen (freiwillig)
+      placeholder: https://
+  - type: textarea
+    id: note
+    attributes:
+      label: Anything else? (optional) · Anmerkung (freiwillig)
+      description: Why is it fun? What could it be compared with?
+  - type: checkboxes
+    id: rules
+    attributes:
+      label: Check · Prüfung
+      options:
+        - label: The source works without login, registration and API key. · Die Quelle funktioniert ohne Anmeldung, Registrierung und Schlüssel.
+          required: true
