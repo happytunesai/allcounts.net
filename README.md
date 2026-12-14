@@ -1,6 +1,8 @@
 <p align="center">
-  <a href="https://allcounts.net"><img src="images/hero.png" alt="allcounts: live charts under a starry sky" width="100%"></a>
+  <a href="https://allcounts.net"><img src="images/hero.png" alt="allcounts.net logo above live line charts: live dashboards from public open data" width="100%"></a>
 </p>
+
+<h1 align="center">allcounts.net: live dashboards from public open data</h1>
 
 <p align="center">
   <b>Real numbers. Correctly calculated. Of no consequence whatsoever.</b><br>
@@ -8,6 +10,10 @@
 </p>
 
 allcounts shows live numbers from public data sources and compares things that have nothing to do with each other: the water level of the Rhine next to the number of people playing Cookie Clicker, Bitcoin next to the temperature in Berlin. Every value comes from a public source and is calculated correctly. What it means is up to you.
+
+- **700+ live data series** from public APIs and open data portals, all reachable without API key or login
+- **Weather, rivers, finance and crypto, gaming, space, cities and odd records**, updated around the clock, from every few minutes to once a day
+- **20 languages** and **more than 60 designs**, free and without ads
 
 This repository is the public contact point for the project. The code of the website lives in a separate, private repository. Issues opened here are copied into our internal tracker and read by a human.
 
@@ -18,6 +24,20 @@ This repository is the public contact point for the project. The code of the web
 - **Share an idea** for a dashboard, a comparison or a page → [open an idea](https://github.com/happytunesai/allcounts.net/issues/new?template=idee.yml)
 
 Prefer not to use a GitHub account? The [suggestion form on the website](https://allcounts.net/suggest) is anonymous. It stores nothing about you, no IP address and no cookie, so we cannot reply there.
+
+## What's on the site
+
+| Page | What you find there |
+|---|---|
+| [Dashboards](https://allcounts.net) | two unrelated live numbers side by side, with charts and history |
+| [Finance & crypto](https://allcounts.net/finance) | exchange rates, crypto prices, purchasing power calculator |
+| [Gaming](https://allcounts.net/gaming) | live player counts from Steam and other games |
+| [Space](https://allcounts.net/space) | where the ISS is, space weather, rocket launches and Earth observation |
+| [World atlas](https://allcounts.net/city) | countries, cities, climate stations and records |
+| [Data network](https://allcounts.net/net) | every series, source and API path as one graph |
+| [Data sources](https://allcounts.net/sources) and [APIs](https://allcounts.net/apis) | where every number comes from, with licence |
+| [Finds](https://allcounts.net/finds) | public APIs, data sources and curious statistics, with sources and licences |
+| [About](https://allcounts.net/about) | what allcounts is, plus visitor statistics |
 
 ## A look inside
 
@@ -63,7 +83,7 @@ We check every suggestion, read the terms and test the source before it goes liv
 
 **Echte Zahlen. Korrekt berechnet. Völlig ohne Belang.** · [allcounts.net](https://allcounts.net)
 
-allcounts zeigt Live-Zahlen aus öffentlichen Datenquellen und vergleicht Dinge, die nichts miteinander zu tun haben. Dieses Repository ist die öffentliche Kontaktstelle. Der Code der Seite liegt in einem eigenen, privaten Repository. Issues von hier landen in unserer internen Liste und werden von einem Menschen gelesen.
+allcounts zeigt Live-Zahlen aus über 700 öffentlichen Datenreihen (Open Data, freie APIs ohne Schlüssel) und vergleicht Dinge, die nichts miteinander zu tun haben: Wetter, Pegel, Finanzen und Krypto, Gaming, Raumfahrt. In 20 Sprachen und mehr als 60 Designs, kostenlos und ohne Werbung. Dieses Repository ist die öffentliche Kontaktstelle. Der Code der Seite liegt in einem eigenen, privaten Repository. Issues von hier landen in unserer internen Liste und werden von einem Menschen gelesen.
 
 - **Datenquelle vorschlagen** → [API-Vorschlag](https://github.com/happytunesai/allcounts.net/issues/new?template=api-vorschlag.yml)
 - **Fehler oder falsche Zahl melden** → [Fehlermeldung](https://github.com/happytunesai/allcounts.net/issues/new?template=fehler.yml)
